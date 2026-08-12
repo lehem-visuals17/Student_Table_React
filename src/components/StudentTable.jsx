@@ -82,7 +82,7 @@ export default function StudentTable() {
 	const columns = [
 		{ title: "ID", dataIndex: "ID", key: "ID" },
 		{
-			title: "nname",
+			title: "name",
 			dataIndex: "Name",
 			key: "Name",
 			filterDropdown: ({
